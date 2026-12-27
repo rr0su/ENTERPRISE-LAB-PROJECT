@@ -1,0 +1,9 @@
+=== C2 DEPLOYMENT ATTEMPT (BLOCKED) ===
+
+Windows Defender blocked the execution of CAREFUL_BROOD.exe (Sliver implant) with:
+"Operation did not complete successfully because the file contains a virus or potentially unwanted software."
+
+Event 1116 in Windows Defender Operational log confirmed the block.
+
+Although we did not obtain a SYSTEM shell, the attack chain up to privilege escalation was successful.
+This demonstrates that even if the C2 is blocked, the attacker can still achieve Domain Admin access.

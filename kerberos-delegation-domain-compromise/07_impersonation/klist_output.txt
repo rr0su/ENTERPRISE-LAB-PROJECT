@@ -1,0 +1,6 @@
+Ticket cache: FILE:Administrator@cifs_WIN-GFUAGBTPP89.lab.local@LAB.LOCAL.ccache
+Default principal: Administrator@lab.local
+
+Valid starting       Expires              Service principal
+09/10/2026 08:50:28  09/10/2026 18:50:27  cifs/WIN-GFUAGBTPP89.lab.local@LAB.LOCAL
+        renew until 09/11/2026 08:50:28

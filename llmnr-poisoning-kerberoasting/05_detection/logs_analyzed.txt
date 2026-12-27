@@ -1,0 +1,26 @@
+================== DETECTION SUMMARY ==================
+
+1. LLMNR Poisoning Detection
+   Event Log: Microsoft-Windows-DNS-Client/Operational
+   Event ID: 1014
+   Indicator: Failed name resolution for "fake-share"
+
+2. NTLM Hash Capture Detection  
+   Event Log: Security
+   Event ID: 4624
+   Indicator: Logons from 192.168.84.137 (Kali IP)
+
+3. Kerberoasting Detection
+   Event Log: Security
+   Event ID: 4769
+   Indicator: TGS requests for svc_sql
+
+4. DCSync Detection
+   Event Log: Security
+   Event ID: 4662
+   Indicator: Directory replication by non-DC user (Administrator/svc_sql)
+
+5. Golden Ticket Detection
+   Event Log: Security
+   Event ID: 4768, 4769
+   Indicator: TGT lifetime > 10 hours

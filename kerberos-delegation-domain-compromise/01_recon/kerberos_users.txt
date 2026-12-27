@@ -1,0 +1,2 @@
+Discovered Kerberos principals:
+  administrator@LAB.LOCAL

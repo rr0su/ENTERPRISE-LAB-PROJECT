@@ -1,0 +1,27 @@
+=== LOG ANALYSIS & DETECTION SUMMARY ===
+
+1. Password Spray Detection
+   - Event ID 4625 (failed logons) seen from 192.168.84.137 across multiple users.
+   - A successful logon (Event 4624) for jsmith followed the failures.
+
+2. Initial Access
+   - Event 4624 with LogonType 10 (RemoteInteractive) from 192.168.84.137 for jsmith.
+
+3. GPO Modification
+   - Event 5136: Directory Service object modified. The GPO "Test GPO" was updated by jsmith.
+   - Object DN: CN={6607D524-E480-4317-8DC7-18887CF97C77},CN=Policies,CN=System,DC=lab,DC=local
+
+4. Privilege Escalation
+   - Event 4728: A member was added to a security-enabled group. jsmith added to Domain Admins.
+
+5. C2 Block
+   - Event 1116 from Windows Defender: Threat detected (Trojan:Win32/Bearfoos.A!ml) in C:\Windows\Temp\beacon.exe
+
+Correlation:
+   The sequence of events shows a clear attack chain: reconnaissance → password spray → WinRM access → GPO modification → escalation → C2 attempt (blocked).
+
+Recommended SIEM alerts:
+   - Alert on multiple 4625 events from same IP in short time.
+   - Alert on 5136 modifications of GPOs by non-Admin users.
+   - Alert on 4728 additions to Domain Admins.
+   - Alert on 1116 Defender blocks (already alerted).

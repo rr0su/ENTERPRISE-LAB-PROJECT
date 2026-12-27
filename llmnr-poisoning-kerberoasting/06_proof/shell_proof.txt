@@ -1,0 +1,22 @@
+================== SHELL PROOF ==================
+
+*Evil-WinRM* PS C:\Users\Administrator\Documents> whoami
+lab\administrator
+
+*Evil-WinRM* PS C:\Users\Administrator\Documents> hostname
+WIN-GFUAGBTPP89
+
+*Evil-WinRM* PS C:\Users\Administrator\Documents> whoami /groups
+LAB\Domain Admins
+LAB\Enterprise Admins
+LAB\Schema Admins
+
+================== GOLDEN TICKET PROOF ==================
+
+$ klist
+Ticket cache: FILE:Administrator.ccache
+Default principal: Administrator@LAB.LOCAL
+
+Valid starting       Expires              Service principal
+09/01/2026 10:11:31  08/29/2036 10:11:31  krbtgt/LAB.LOCAL@LAB.LOCAL
+        renew until 08/29/2036 10:11:31

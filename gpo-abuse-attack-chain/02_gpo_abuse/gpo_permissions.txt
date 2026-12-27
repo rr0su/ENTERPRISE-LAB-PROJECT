@@ -1,0 +1,7 @@
+GPO: Test GPO
+Trustee     : jsmith
+TrusteeType : User
+Permission  : GpoEditDeleteModifySecurity
+Inherited   : False
+
+This confirms jsmith has write/modify permissions on the GPO, allowing abuse.

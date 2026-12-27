@@ -1,0 +1,17 @@
+Command:
+  bloodyAD -d lab.local -u delegator -p Password123 --dc-ip 192.168.84.141 get writable --otype COMPUTER
+
+Result:
+  distinguishedName: CN=WIN-GFUAGBTPP89,OU=Domain Controllers,DC=lab,DC=local
+  permission: CREATE_CHILD; WRITE
+  OWNER: WRITE
+  DACL: WRITE
+
+  distinguishedName: CN=SRV01,CN=Computers,DC=lab,DC=local
+  permission: CREATE_CHILD; WRITE
+  OWNER: WRITE
+  DACL: WRITE
+
+Analysis:
+  delegator has WRITE on DACL of both DC and SRV01 computer objects.
+  This grants ability to modify msDS-AllowedToActOnBehalfOfOtherIdentity (RBCD).

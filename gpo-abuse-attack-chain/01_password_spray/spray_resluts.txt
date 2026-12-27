@@ -1,0 +1,23 @@
+──(test㉿kali)-[~/Desktop/Redteam/badbloodx/lab_2]
+└─$ crackmapexec smb 192.168.84.141 -u 'Administrator' -p 'Test@2026' --pass-pol
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  [*] Windows 10 / Server 2019 Build 17763 x64 (name:WIN-GFUAGBTPP89) (domain:lab.local) (signing:True) (SMBv1:False)
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  [+] lab.local\Administrator:Test@2026 (Pwn3d!)
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  [+] Dumping password info for domain: LAB
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Minimum password length: 7
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Password history length: 24
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Maximum password age: 41 days 23 hours 53 minutes 
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Password Complexity Flags: 000001
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Refuse Password Change: 0
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Password Store Cleartext: 0
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Password Lockout Admins: 0
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Password No Clear Change: 0
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Password No Anon Change: 0
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89      Domain Password Complex: 1
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Minimum password age: 1 day 4 minutes 
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Reset Account Lockout Counter: 10 minutes 
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Locked Account Duration: 10 minutes 
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Account Lockout Threshold: None
+SMB         192.168.84.141  445    WIN-GFUAGBTPP89  Forced Log off Time: Not Set
+                                                                               

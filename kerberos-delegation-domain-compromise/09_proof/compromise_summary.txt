@@ -1,0 +1,23 @@
+=== DOMAIN COMPROMISE PROOF ===
+
+Domain:        lab.local
+DC IP:         192.168.84.141
+DC Hostname:   WIN-GFUAGBTPP89
+
+ATTACK PATH:
+  1. AS-REP Roast asrepuser       → Password123
+  2. Kerberoast delegator          → Password123
+  3. WinRM access as delegator     → Interactive shell
+  4. RBCD on DC computer object    → delegator trusted to delegate
+  5. S4U2Self + S4U2Proxy          → Administrator CIFS ticket
+  6. DCSync via ticket             → Full domain hash dump
+
+CRITICAL HASHES OBTAINED:
+  Administrator  : 5a6527fcd27d35f33e8288173ed6f20c
+  krbtgt         : a32f6b886e99ac2a357b4e91235ce079
+
+IMPACT:
+  - Full Domain Admin access
+  - All domain user hashes compromised (~2500 accounts)
+  - KRBTGT hash = ability to forge Golden Tickets
+  - DC machine account hash = ability to forge Silver Tickets

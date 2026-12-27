@@ -1,0 +1,9 @@
+Command:
+  evil-winrm -i 192.168.84.141 -u delegator -p Password123
+
+Result:
+  *Evil-WinRM* PS C:\Users\delegator\Documents> whoami
+  lab\delegator
+
+  Group: BUILTIN\Remote Management Users  [Enabled]
+  Privilege: SeMachineAccountPrivilege    [Enabled]
